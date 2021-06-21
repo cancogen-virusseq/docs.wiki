@@ -20,4 +20,4 @@ Virus metadata is submitted as a .tsv file. Viral genome data must be submitted 
 
 ## Submitting through the API
 
-TBS
+TBD
