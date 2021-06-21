@@ -8,7 +8,7 @@ Virus metadata is submitted as a .tsv file. Viral genome data must be submitted 
 
 ### To format your viral sequence files:
 1. Make sure they have the file extension `.fasta`, `.fa`, or zipped fastas in `.gz` format.
-2. Each sequence must be preceded be a description line, beginning with a >. The description line should include >hCoV-19/country/identifier/year sequenced. This identifier must match exactly the "Isolate" column in the TSV file.
+2. Each sequence must be preceded be a description line, beginning with a >. The description line should include `>hCoV-19/country/identifier/year sequenced`. This identifier must match exactly the `Isolate` column in the TSV file.
 
 ## Submitting through the Portal
 1. Login to the portal with same email address with which you registered. 
