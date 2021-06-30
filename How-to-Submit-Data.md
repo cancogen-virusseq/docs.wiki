@@ -13,7 +13,7 @@ Virus metadata is submitted as a `.tsv` file. Viral genome data must be submitte
 ## Submitting through the Portal
 1. Login to the portal with same email address with which you registered. 
 2. Navigate to the `Submission Dashboard` tab in the top left of your screen.  
-  - On this page you will see 2 sections: on the left, a list of all past/ongoing submissions, and submission instructions on the right.
+   - On this page you will see 2 sections: on the left, a list of all past/ongoing submissions, and submission instructions on the right.
 3. Format your files according to the specifications above, and then click the `Upload Files` button to select your files. 
 4. If submitted metadata and fasta files line up accordingly, you submission will automatically begin. If your submission has data format errors, they will be shown on the screen.  Please correct the files and try the upload again.  
 
