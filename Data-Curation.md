@@ -1,4 +1,7 @@
 Data Curation is granted only to approved individuals with an administrative account. 
+- [How to create a new study](#how-to-create-a-new-study)
+- [How to add data submitters to studies](#how-to-add-data-submitters-to-studies)
+- [How to remove data submitters from studies](#how-to-remove-data-submitters-from-studies)
 
 ## How to create a new study 
 1. Login to the [Virus-Seq Portal](https://virusseq-dataportal.ca/). 
