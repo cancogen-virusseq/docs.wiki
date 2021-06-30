@@ -1,6 +1,6 @@
 Data Curation is granted only to approved individuals with an administrative account. 
 
-## How to create a study 
+## How to create a new study 
 1. Login to the [Virus-Seq Portal](https://virusseq-dataportal.ca/). 
 2. In to top left corner, click the dropdown and then select `Manage Studies`. 
 3. Once on the management page, click the `Create Study` button. A modal will open and you will be prompted to fill in the required details. 
@@ -17,7 +17,7 @@ For example:
 
 The study has now been initialized. Data curators can complete data uploads, or approved study data submitters can be added. 
 
-## How to add users
+## How to add data submitters to studies
 
 1. Login to the [Virus-Seq Portal](https://virusseq-dataportal.ca/). 
 2. In to top left corner, click the dropdown and then select `Manage Studies`.
@@ -33,7 +33,7 @@ The study has now been initialized. Data curators can complete data uploads, or 
 
 The data submitter has now been granted permission to upload data for this study.  On their next login, the permissions should appear on their account. 
 
-## How to remove users
+## How to remove data submitters from studies
 1. Login to the [Virus-Seq Portal](https://virusseq-dataportal.ca/). 
 2. In to top left corner, click the dropdown and then select `Manage Studies`.
 3. Once on the management page, `Control+F` and search for the email of the user you would like to remove permissions for. Click the garbage can icon next to their name, then select `Remove` in the confirmation modal that appears. 
