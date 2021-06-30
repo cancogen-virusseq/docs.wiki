@@ -17,6 +17,7 @@ Virus metadata is submitted as a `.tsv` file. Viral genome data must be submitte
 3. Format your files according to the specifications above, and then click the `Upload Files` button to select your files. 
 4. If submitted metadata and fasta files line up accordingly, you submission will automatically begin. If your submission has data format errors, they will be shown on the screen.  Please correct the files and try the upload again.  
 
+Once submission has been validated, upload will begin immediately.  You will see data reflected in real-time as it published in the Virus-Seq portal.
 
 ## Submitting through the API
 
