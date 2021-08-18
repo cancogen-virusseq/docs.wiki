@@ -21,5 +21,43 @@ Virus metadata is submitted as a `.tsv` file. Viral genome data must be submitte
 Once submission has been validated, upload will begin immediately.  You will see data reflected in real-time as it published in the Virus-Seq portal.
 
 # Submitting through the API
+Data can be subbmitted through scripted methods to the API.  In order to sbmit data to the API, you must have a token.  To access your personal token: \
+1. Login to the V
 
-TBD
+![profile](https://github.com/cancogen-virus-seq/docs/blob/main/profile_and_token_page.png)
+### Examples
+**HTTP:**
+```HTTP
+POST /submissions HTTP/1.1
+Host: muse.virusseq-dataportal.ca
+Authorization: Bearer <token goes here>
+Content-Length: 599
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="files"; filename="/C:/Users/rbajari/Downloads/L00212401.fasta"
+Content-Type: <Content-Type header here>
+
+(data)
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="files"; filename="/path/to/fasta/file-or-files/L00212401.fasta"
+Content-Type: <Content-Type header here>
+
+(data)
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="files"; filename="files=@"/path/to/metadata/file/metadata.tsv"
+Content-Type: <Content-Type header here>
+
+(data)
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+```
+
+**curl:**
+
+
+```curl
+curl --location --request POST 'https://muse.virusseq-dataportal.ca/submissions' \
+--header 'Authorization: Bearer <token goes here>' \
+--form 'files=@"/path/to/fasta/file-or-files/L00212401.fasta"' \
+--form 'files=@"/path/to/metadata/file/metadata.tsv"'
+```
