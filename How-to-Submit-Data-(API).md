@@ -15,7 +15,7 @@ In order to submit data to the API, you must have a token encoding access.  To r
 
 ![profile](https://github.com/cancogen-virus-seq/docs/blob/main/profile_and_token_page.png)
 ### Examples of API usage 
-After [preparing your data files](https://github.com/cancogen-virus-seq/docs/wiki/How-to-Submit-Data#formatting-your-files), you can use the API and your personal token to format submission requests. 
+After [preparing your data files](https://github.com/cancogen-virus-seq/docs/wiki/How-to-Submit-Data-(UI)#formatting-your-files), you can use the API and your personal token to format submission requests. 
 
 For example, using **curl:**
 ```curl
