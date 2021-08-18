@@ -1,3 +1,4 @@
+# Submitting through the UI
 ## Formatting your files
 Virus metadata is submitted as a `.tsv` file. Viral genome data must be submitted as a `.fasta` file. Up to 5000 samples can be submitted in a single submission, but note that the larger the file the longer the submission will take. FASTA files are accepted individually, or as a single concatenated FASTA containing all samples in one file.
 
@@ -19,6 +20,6 @@ Virus metadata is submitted as a `.tsv` file. Viral genome data must be submitte
 
 Once submission has been validated, upload will begin immediately.  You will see data reflected in real-time as it published in the Virus-Seq portal.
 
-## Submitting through the API
+# Submitting through the API
 
 TBD
