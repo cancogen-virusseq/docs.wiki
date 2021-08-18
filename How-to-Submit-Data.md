@@ -21,43 +21,32 @@ Virus metadata is submitted as a `.tsv` file. Viral genome data must be submitte
 Once submission has been validated, upload will begin immediately.  You will see data reflected in real-time as it published in the Virus-Seq portal.
 
 # Submitting through the API
-Data can be subbmitted through scripted methods to the API.  In order to sbmit data to the API, you must have a token.  To access your personal token: \
-1. Login to the V
+Data can be submitted through scripted methods to the API.  
+
+## API Documentation 
+You can explore the data submission API through the [Swagger API Docs](https://muse.virusseq-dataportal.ca/swagger-ui/#/Muse/Submit).  
+
+## Getting an Access token to submit data
+In order to submit data to the API, you must have a token encoding access.  To retrieve your personal token: 
+1. Login to the [Virus-Seq portal](https://portal.dev.cancogen.cancercollaboratory.org/login) and click the `Profile and Token` page from the top right user navigation bar. 
+2. Click the `Copy` button next to your personal token. 
+
+>**!!  NOTE  !!**
+>- Your access token is associated with your user credentials and should **NEVER be shared with anyone**.
+>- Your access token lasts only for **24 hours**.
 
 ![profile](https://github.com/cancogen-virus-seq/docs/blob/main/profile_and_token_page.png)
-### Examples
-**HTTP:**
-```HTTP
-POST /submissions HTTP/1.1
-Host: muse.virusseq-dataportal.ca
-Authorization: Bearer <token goes here>
-Content-Length: 599
-Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+### Examples of API usage 
+After [preparing your data files](https://github.com/cancogen-virus-seq/docs/wiki/How-to-Submit-Data#formatting-your-files), you can use the API and your personal token to format submission requests. 
 
-----WebKitFormBoundary7MA4YWxkTrZu0gW
-Content-Disposition: form-data; name="files"; filename="/C:/Users/rbajari/Downloads/L00212401.fasta"
-Content-Type: <Content-Type header here>
-
-(data)
-----WebKitFormBoundary7MA4YWxkTrZu0gW
-Content-Disposition: form-data; name="files"; filename="/path/to/fasta/file-or-files/L00212401.fasta"
-Content-Type: <Content-Type header here>
-
-(data)
-----WebKitFormBoundary7MA4YWxkTrZu0gW
-Content-Disposition: form-data; name="files"; filename="files=@"/path/to/metadata/file/metadata.tsv"
-Content-Type: <Content-Type header here>
-
-(data)
-----WebKitFormBoundary7MA4YWxkTrZu0gW
-```
-
-**curl:**
-
-
+For example, using **curl:**
 ```curl
 curl --location --request POST 'https://muse.virusseq-dataportal.ca/submissions' \
 --header 'Authorization: Bearer <token goes here>' \
 --form 'files=@"/path/to/fasta/file-or-files/L00212401.fasta"' \
 --form 'files=@"/path/to/metadata/file/metadata.tsv"'
 ```
+
+### Notes about API Submission- 
+- If your token is expired, your submission will not work. 
+- Only one TSV can be uploaded.  One or more `.fasta` or `.fa` file can be uploaded. 
