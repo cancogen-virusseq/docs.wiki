@@ -78,3 +78,4 @@ You can see an example of an Errored payload below (something was wrong with the
 ### Notes about API Submission
 - If your token is expired, your submission will not work. 
 - Only one TSV can be uploaded.  One or more `.fasta`, `.fa`, or `.gz` file(s) can be uploaded. 
+- Please limit individual submissions to 5000 samples or less. 
