@@ -25,6 +25,6 @@ curl --location --request POST 'https://muse.virusseq-dataportal.ca/submissions'
 --form 'files=@"/path/to/metadata/file/metadata.tsv"'
 ```
 
-### Notes about API Submission- 
+### Notes about API Submission
 - If your token is expired, your submission will not work. 
-- Only one TSV can be uploaded.  One or more `.fasta` or `.fa` file can be uploaded. 
+- Only one TSV can be uploaded.  One or more `.fasta`, `.fa`, or `.gz` file(s) can be uploaded. 
