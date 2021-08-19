@@ -63,7 +63,7 @@ You can see an example of an Errored payload below (something was wrong with the
         },
         {
             "submissionId": "be938d36-3614-410c-baae-b514daf1c4ab",
-            "studyId": "DRGN-INTL,
+            "studyId": "DRGN-INTL",
             "submitterSampleId": "DRGN_45601",
             "status": "COMPLETE",
             "originalFilePair": [
