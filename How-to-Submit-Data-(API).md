@@ -67,7 +67,7 @@ For each viral genome that was included in the submission, you will see an objec
 - list of errors if any 
 - a unique id called `analysis-id`
 
-You can see an example of an Errored payload below (something was wrong with the submitted data) versus a successful upload below.  
+You can see an example of an `ERROR` payload below (something was wrong with the submitted data) versus a successful `COMPLETE` upload below.  
 
 ```json
     "data": [
