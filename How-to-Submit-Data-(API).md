@@ -14,7 +14,8 @@ In order to submit data to the API, you must have a token encoding access.  To r
 >- Your access token lasts only for **24 hours**.
 
 ![profile](https://github.com/cancogen-virus-seq/docs/blob/main/profile_and_token_page.png)
-### Creating a submissions
+
+### Creating a submission
 After [preparing your data files](https://github.com/cancogen-virus-seq/docs/wiki/How-to-Submit-Data-(UI)#formatting-your-files), you can use the API and your personal token to format submission requests. 
 
 For example, using **curl:**
