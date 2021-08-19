@@ -34,10 +34,31 @@ If your files were  formatted correctly, you will receive a submission id in res
 }
 ```
 
+If there was an issue with the format of the files, or if your # of viral genomes in the metadata TSV does not match the number of viral genomes submitted in fasta files, then you will receive an error.  For example: 
+
+```
+{
+    "status": "BAD_REQUEST",
+    "message": "Headers are incorrect!",
+    "errorInfo": {
+        "unknownHeaders": [],
+        "missingHeaders": [
+            "GISAID accession",
+            "diagnostic pcr Ct value null reason"
+        ]
+    }
+}
+```
+
+Troubleshoot the issues with the file until the upload proceed.  Common things to check include: 
+- make sure all the required headers are present. The latest example TSV can be found [here](https://github.com/cancogen-virus-seq/metadata-schemas/blob/main/virusseq_metadata_template.tsv). 
+- make sure the samples listed in the metadata file match the samples in the provided fasta
+
+
 ### Checking submission progress
 
 ```curl
-curl --location --request GET 'https://muse.dev.cancogen.cancercollaboratory.org/uploads?page=0&size=100&sortDirection=DESC&sortField=createdAt&submissionId={submission id goes here}' \
+curl --location --request GET 'https://https://muse.virusseq-dataportal.ca/uploads?page=0&size=100&sortDirection=DESC&sortField=createdAt&submissionId={submission id goes here}' \
 --header 'Authorization: Bearer <token goes here>'
 ```
 
