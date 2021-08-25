@@ -2,7 +2,7 @@
 Data can be submitted through scripted methods to the API.  
 
 ## API Documentation 
-You can explore the data submission API through the [Swagger API Docs](https://muse.virusseq-dataportal.ca/swagger-ui/#/Muse/Submit).  
+You can explore the data submission API through the [Swagger API Docs](https://muse.virusseq-dataportal.ca/swagger-ui/).  
 
 ## Getting an Access token to submit data
 In order to submit data to the API, you must have a token encoding access.  To retrieve your personal token: 
