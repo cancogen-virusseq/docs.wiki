@@ -6,7 +6,7 @@ You can explore the data submission API through the [Swagger API Docs](https://m
 
 ## Getting an Access token to submit data
 In order to submit data to the API, you must have a token encoding access.  To retrieve your personal token: 
-1. Login to the [Virus-Seq portal](https://portal.dev.cancogen.cancercollaboratory.org/login) and click the `Profile and Token` page from the top right user navigation bar. 
+1. Login to the [Virus-Seq portal](https://portal.cancogen.cancercollaboratory.org/login) and click the `Profile and Token` page from the top right user navigation bar. 
 2. Click the `Copy` button next to your personal token. 
 
 >**!!  NOTE  !!**
