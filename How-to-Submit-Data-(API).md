@@ -58,7 +58,7 @@ Troubleshoot the issues with the file until the upload proceed.  Common things t
 ### Checking submission progress
 
 ```curl
-curl --location --request GET 'https://https://muse.virusseq-dataportal.ca/uploads?page=0&size=100&sortDirection=DESC&sortField=createdAt&submissionId={submission id goes here}' \
+curl --location --request GET 'https://muse.virusseq-dataportal.ca/uploads?page=0&size=100&sortDirection=DESC&sortField=createdAt&submissionId={submission id goes here}' \
 --header 'Authorization: Bearer <token goes here>'
 ```
 
